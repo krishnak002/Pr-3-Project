@@ -1,0 +1,52 @@
+.custom-navbar {
+  background: #fff8f0;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4b2e2b !important;
+}
+
+.nav-link {
+  color: #4b2e2b !important;
+  margin: 0 15px;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  width: 0%;
+  height: 2px;
+  background: #c08552;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+}
+
+.nav-icons svg {
+  font-size: 1.3rem;
+  margin-left: 15px;
+  cursor: pointer;
+  color: #4b2e2b;
+  transition: 0.3s;
+}
+
+.nav-icons svg:hover {
+  color: #c08552;
+}
